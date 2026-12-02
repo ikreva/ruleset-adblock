@@ -1,42 +1,42 @@
 {
   "hagezi-pro": {
     "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
-    "blockLines": 225273,
-    "version": "2026.1201.0808.24",
-    "modified": "01 Dec 2026 08:08 UTC",
-    "sha256": "75b32af3fc6167e9",
-    "fetchedAt": "2026-12-01T09:41:26.423Z"
+    "blockLines": 224014,
+    "version": "2026.1202.1102.02",
+    "modified": "02 Dec 2026 11:02 UTC",
+    "sha256": "8d69d5bc276e9d41",
+    "fetchedAt": "2026-12-02T16:32:51.591Z"
   },
   "hagezi-light": {
     "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/light.txt",
-    "blockLines": 80907,
-    "version": "2026.1201.0808.00",
-    "modified": "01 Dec 2026 08:08 UTC",
-    "sha256": "2645d6c90f9733bb",
-    "fetchedAt": "2026-12-01T09:41:25.609Z"
+    "blockLines": 80749,
+    "version": "2026.1202.1101.49",
+    "modified": "02 Dec 2026 11:01 UTC",
+    "sha256": "528c9192d9f7828c",
+    "fetchedAt": "2026-12-02T16:32:51.438Z"
   },
   "hagezi-normal": {
     "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt",
-    "blockLines": 180087,
-    "version": "2026.1201.0806.44",
-    "modified": "01 Dec 2026 08:06 UTC",
-    "sha256": "4888248f1229ca0b",
-    "fetchedAt": "2026-12-01T09:41:26.351Z"
+    "blockLines": 177375,
+    "version": "2026.1202.1100.43",
+    "modified": "02 Dec 2026 11:00 UTC",
+    "sha256": "3e004982c7783d5e",
+    "fetchedAt": "2026-12-02T16:32:51.512Z"
   },
   "hagezi-proplus": {
     "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.plus.txt",
-    "blockLines": 241351,
-    "version": "2026.1201.0812.46",
-    "modified": "01 Dec 2026 08:12 UTC",
-    "sha256": "70b489a40ac16a01",
-    "fetchedAt": "2026-12-01T09:41:26.492Z"
+    "blockLines": 239786,
+    "version": "2026.1202.1103.49",
+    "modified": "02 Dec 2026 11:03 UTC",
+    "sha256": "43adc10acc9f18d4",
+    "fetchedAt": "2026-12-02T16:32:51.679Z"
   },
   "hagezi-ultimate": {
     "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/ultimate.txt",
-    "blockLines": 275484,
-    "version": "2026.1201.0814.43",
-    "modified": "01 Dec 2026 08:14 UTC",
-    "sha256": "d6e34b4c38b76bff",
-    "fetchedAt": "2026-12-01T09:41:26.570Z"
+    "blockLines": 268919,
+    "version": "2026.1202.1105.19",
+    "modified": "02 Dec 2026 11:05 UTC",
+    "sha256": "98ae97134ed5733c",
+    "fetchedAt": "2026-12-02T16:32:51.778Z"
   }
 }
