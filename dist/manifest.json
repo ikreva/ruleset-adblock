@@ -1,109 +1,109 @@
 {
-  "generatedAt": "2026-12-13T08:57:44.682Z",
+  "generatedAt": "2026-12-14T09:17:44.622Z",
   "allowCount": 48,
   "tiers": {
     "hagezi-light": {
       "upstream": {
         "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/light.txt",
-        "blockLines": 91034,
-        "version": "2026.1213.0743.23",
-        "modified": "13 Dec 2026 07:43 UTC",
-        "sha256": "4c245ea0b6b57d3a",
-        "fetchedAt": "2026-12-13T08:57:35.308Z"
+        "blockLines": 91018,
+        "version": "2026.1214.0301.47",
+        "modified": "14 Dec 2026 03:01 UTC",
+        "sha256": "e0955a4c3e8c4d4d",
+        "fetchedAt": "2026-12-14T09:17:33.101Z"
       },
       "stats": {
-        "raw": 91034,
-        "block": 91034,
+        "raw": 91018,
+        "block": 91018,
         "upstreamAllow": 0,
         "skippedModifier": 0,
         "invalid": 0,
         "excluded": 0,
         "pruned": 0,
-        "final": 91034
+        "final": 91018
       },
       "floor": 60000
     },
     "hagezi-normal": {
       "upstream": {
         "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt",
-        "blockLines": 174959,
-        "version": "2026.1213.0742.28",
-        "modified": "13 Dec 2026 07:42 UTC",
-        "sha256": "f07453ba14e23bed",
-        "fetchedAt": "2026-12-13T08:57:35.350Z"
+        "blockLines": 175213,
+        "version": "2026.1214.0300.47",
+        "modified": "14 Dec 2026 03:00 UTC",
+        "sha256": "e6af28a05296e74b",
+        "fetchedAt": "2026-12-14T09:17:33.152Z"
       },
       "stats": {
-        "raw": 174959,
-        "block": 174959,
+        "raw": 175213,
+        "block": 175213,
         "upstreamAllow": 0,
         "skippedModifier": 0,
         "invalid": 0,
         "excluded": 0,
         "pruned": 0,
-        "final": 174959
+        "final": 175213
       },
       "floor": 150000
     },
     "hagezi-pro": {
       "upstream": {
         "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
-        "blockLines": 233709,
-        "version": "2026.1213.0743.46",
-        "modified": "13 Dec 2026 07:43 UTC",
-        "sha256": "db2d5861d8c76b18",
-        "fetchedAt": "2026-12-13T08:57:35.395Z"
+        "blockLines": 233904,
+        "version": "2026.1214.0302.13",
+        "modified": "14 Dec 2026 03:02 UTC",
+        "sha256": "782b93845f69435c",
+        "fetchedAt": "2026-12-14T09:17:33.216Z"
       },
       "stats": {
-        "raw": 233709,
-        "block": 233709,
+        "raw": 233904,
+        "block": 233904,
         "upstreamAllow": 0,
         "skippedModifier": 0,
         "invalid": 0,
         "excluded": 0,
         "pruned": 0,
-        "final": 233709
+        "final": 233904
       },
       "floor": 200000
     },
     "hagezi-proplus": {
       "upstream": {
         "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.plus.txt",
-        "blockLines": 247815,
-        "version": "2026.1213.0746.44",
-        "modified": "13 Dec 2026 07:46 UTC",
-        "sha256": "8993652c60898c05",
-        "fetchedAt": "2026-12-13T08:57:35.440Z"
+        "blockLines": 247985,
+        "version": "2026.1214.0305.03",
+        "modified": "14 Dec 2026 03:05 UTC",
+        "sha256": "638c0584e519409b",
+        "fetchedAt": "2026-12-14T09:17:33.274Z"
       },
       "stats": {
-        "raw": 247815,
-        "block": 247815,
+        "raw": 247985,
+        "block": 247985,
         "upstreamAllow": 0,
         "skippedModifier": 0,
         "invalid": 0,
         "excluded": 1,
         "pruned": 0,
-        "final": 247814
+        "final": 247984
       },
       "floor": 210000
     },
     "hagezi-ultimate": {
       "upstream": {
         "url": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/ultimate.txt",
-        "blockLines": 272055,
-        "version": "2026.1213.0748.15",
-        "modified": "13 Dec 2026 07:48 UTC",
-        "sha256": "3a2b305a935686e0",
-        "fetchedAt": "2026-12-13T08:57:35.486Z"
+        "blockLines": 272045,
+        "version": "2026.1214.0306.36",
+        "modified": "14 Dec 2026 03:06 UTC",
+        "sha256": "9e65629e67439d4f",
+        "fetchedAt": "2026-12-14T09:17:33.339Z"
       },
       "stats": {
-        "raw": 272055,
-        "block": 272055,
+        "raw": 272045,
+        "block": 272045,
         "upstreamAllow": 0,
         "skippedModifier": 0,
         "invalid": 0,
         "excluded": 1,
         "pruned": 0,
-        "final": 272054
+        "final": 272044
       },
       "floor": 240000
     }
