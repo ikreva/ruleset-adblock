@@ -163,6 +163,30 @@ try {
       }
     }
   }
+// ---- allow-list 产物核验（与 sources/allow.list 剪枝后完全一致）----
+{
+  const allowJson = JSON.parse(readFileSync(join(dist, "allow-list.json"), "utf8"));
+  const allowList = allowJson.rules[0].domain_suffix;
+  const allowText = readFileSync(join(dist, "allow-list.list"), "utf8").split(/\r?\n/).filter(l => l.trim());
+  assert("F1 allow-list json 与 .list 一致",
+    allowText.length === allowList.length && allowText.every((l, i) => l === "+." + allowList[i]),
+    `list=${allowText.length} json=${allowList.length}`);
+  assert("F2 allow-list 覆盖全部 sources/allow.list",
+    allowEntries.every(d => Boolean(hitsSuffixSet(new Set(allowList), d))),
+    `entries=${allowEntries.length}`);
+  const out = join(workDir, "allow-list.readback.json");
+  const r = spawnSync(singbox, ["rule-set", "decompile", join(dist, "allow-list.srs"), "-o", out],
+    { encoding: "utf8", timeout: 120000 });
+  if (r.error || r.status !== 0) fail(`allow-list srs 反编译失败：${r.error?.message || r.stderr || r.stdout}`);
+  const backSet = new Set(JSON.parse(readFileSync(out, "utf8")).rules[0].domain_suffix ?? []);
+  assert("F3 allow-list srs 反编译读回一致", backSet.size === allowList.length, `srs=${backSet.size} json=${allowList.length}`);
+  const mrsBuf = existsSync(join(dist, "allow-list.mrs")) ? readFileSync(join(dist, "allow-list.mrs")) : null;
+  assert("F4 allow-list mrs 存在且魔数/条数一致", Boolean(mrsBuf && (() => {
+    const raw = zstdDecompressSync(mrsBuf);
+    return raw.subarray(0, 3).toString("ascii") === "MRS" && raw[4] === 0 && Number(raw.readBigUInt64BE(5)) === allowList.length;
+  })()), mrsBuf ? `${mrsBuf.length} 字节` : "缺失");
+}
+
 } finally {
   rmSync(workDir, { recursive: true, force: true });
 }

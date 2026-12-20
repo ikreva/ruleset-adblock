@@ -19,8 +19,9 @@
 | `dist/X.list` | mihomo domain text（`+.域名` 行，`behavior: domain, format: text`） | 人读与二次转换 |
 | `dist/X.json` | sing-box source json（version 3） | 透明可审计 |
 | `dist/manifest.json` | 各档构建统计与上游版本 | 溯源（内容未变时幂等保留时间戳） |
+| `dist/allow-list.{srs,mrs,list,json}` | `sources/allow.list` 同步编译产物 | 供客户端放行例外直接引用（置于广告集之前） |
 
-TIF（威胁情报叠加）与 DoH/VPN-Bypass 类名单不随档发布，避免阻断自用加密 DNS 造成自杀。
+TIF（威胁情报叠加）与 DoH/VPN-Bypass 类名单不随档发布，避免阻断自用加密 DNS 造成自杀。HaGeZi 定位为**国际广告/遥测/追踪主防 + 低误杀**；国内 App 开屏、小程序、短视频内嵌广告覆盖有限，如需强力去国内广告请另外叠加国内规则。
 
 ## 使用
 
@@ -35,6 +36,8 @@ rule-providers:
     url: "https://cdn.jsdelivr.net/gh/ikreva/ruleset-adblock@main/dist/hagezi-pro.mrs"
     path: ./ruleset/hagezi-pro.mrs
     interval: 86400
+#   allow-list: https://cdn.jsdelivr.net/gh/ikreva/ruleset-adblock@main/dist/allow-list.mrs
+#   hagezi-pro: https://cdn.jsdelivr.net/gh/ikreva/ruleset-adblock@main/dist/hagezi-pro.mrs
 rules:
   # 放行例外必须置于广告集之前
   - RULE-SET,allow-list,DIRECT

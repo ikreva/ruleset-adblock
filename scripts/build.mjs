@@ -211,6 +211,19 @@ for (const { name, floor } of tiers) {
   run(mihomo, ["convert-ruleset", "domain", "text", join(dist, `${name}.list`), join(dist, `${name}.mrs`)], `mihomo convert-ruleset ${name}`);
 }
 
+// 额外发布 allow-list 产物，供客户端路由层放行例外直接引用
+{
+  const allowSet = new Set(allow);
+  pruneRedundantSuffixes(allowSet);
+  const allowSorted = [...allowSet].sort();
+  const allowSource = { version: 3, rules: [{ domain_suffix: allowSorted }] };
+  writeFileSync(join(dist, "allow-list.json"), JSON.stringify(allowSource, null, 2) + "\n");
+  writeFileSync(join(dist, "allow-list.list"), allowSorted.map(d => "+." + d).join("\n") + "\n");
+  log(`编译 allow-list.srs / allow-list.mrs（${allowSorted.length} 条）...`);
+  run(singbox, ["rule-set", "compile", "-o", join(dist, "allow-list.srs"), join(dist, "allow-list.json")], "sing-box compile allow-list");
+  run(mihomo, ["convert-ruleset", "domain", "text", join(dist, "allow-list.list"), join(dist, "allow-list.mrs")], "mihomo convert-ruleset allow-list");
+}
+
 // manifest 幂等写入：若 allowCount 与 tiers 均未变化则沿用旧 generatedAt，避免无意义 git diff
 const manifestPath = join(dist, "manifest.json");
 const prevManifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, "utf8")) : null;
